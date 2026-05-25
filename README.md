@@ -164,7 +164,3 @@ Solicita permissões (câmera, microfone, biblioteca)
 - **expo-sharing** — compartilhamento de arquivos
 
 ---
-
-## Projeto desenvolvido na DIO
-
-Este projeto foi desenvolvido como parte dos projetos práticos da plataforma [DIO (Digital Innovation One)](https://www.dio.me/).
